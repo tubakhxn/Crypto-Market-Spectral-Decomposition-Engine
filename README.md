@@ -1,6 +1,7 @@
 # Crypto Market Spectral Decomposition Engine
 
 **Creator/Dev:** tubakhxn
+<img width="2971" height="1525" alt="image" src="https://github.com/user-attachments/assets/e7f0569f-2f29-4309-896e-b63271cdbee5" />
 
 ---
 
@@ -51,3 +52,4 @@ This project is an advanced Streamlit application for analyzing crypto market pr
 
 ## Contact
 For questions or collaboration, contact tubakhxn.
+
